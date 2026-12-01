@@ -41,18 +41,25 @@ PER_GAME_DENYLIST: dict[str, list[str]] = {
     ],
     "Bubble Bobble Part 2": [
         "1986",                 # First game's launch year
+        "Bobble Game",
         "Bobble N",             # "NES" and "Nintendo"
         "Bobble (N",            # Not calling out "2" before NES/Nintendo
+        "Bobble -",
     ],
     "Chip and Dale Rescue Rangers 2": [
         "Rangers N",            # "NES" and "Nintendo"
         "Rangers (N",           # "NES" and "Nintendo"
-        "Rescue Rangers 1",
+        "Rangers -",
+        "Rangers 1",
         "1990"                  # Rescue Rangers 1 was released in 1990, 2 in 1994
+    ],
+    "Die Hard": [
+        "Skate or Die",
     ],
     "Donkey Kong": [
         "Kong 2",
         "Kong 3",
+        "Kong Jr",
     ],
     "Duck Tales": [
         "DuckTales 2",
@@ -65,6 +72,9 @@ PER_GAME_DENYLIST: dict[str, list[str]] = {
     ],
     "Mario Bros [5 Screw]": [
         "Super",                # Ignore Super Mario Bros games
+    ],
+    "Mario Bros Arcade Classics Series": [
+        "Super",
     ],
     "Power Blade": [
         "Power Blade 2",
@@ -79,6 +89,9 @@ PER_GAME_DENYLIST: dict[str, list[str]] = {
     "Tiny Toon Adventures": [
         "Adventures 2",         # Sequel
         "Trouble in Wackyland", # Sequel
+    ],
+    "Wrecking Crew": [
+        "5-Screw",
     ],
 }
 
