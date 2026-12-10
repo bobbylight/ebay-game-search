@@ -34,6 +34,8 @@ GLOBAL_DENYLIST: list[str] = [
 PER_GAME_DENYLIST: dict[str, list[str]] = {
     # "Kid Icarus": ["reproduction", "repro", "manual only"],
     "Batman: Return of the Joker": [
+        "Batman: The",
+        "Batman - The",
         "Batman Returns",       # Different game
     ],
     "Batman The Video Game": [
@@ -60,6 +62,10 @@ PER_GAME_DENYLIST: dict[str, list[str]] = {
         "Kong 2",
         "Kong 3",
         "Kong Jr",
+    ],
+    "Donkey Kong Jr Math": [
+        "Jr -",
+        "JR (",
     ],
     "Duck Tales": [
         "DuckTales 2",
@@ -91,6 +97,7 @@ PER_GAME_DENYLIST: dict[str, list[str]] = {
         "Trouble in Wackyland", # Sequel
     ],
     "Wrecking Crew": [
+        "5 Screw",
         "5-Screw",
     ],
 }
@@ -101,6 +108,7 @@ USER_DENYLIST: list[str] = [
     "jonzzz",                  # repro carts
     "malja1990",               # Sells reproductions almost exclusively, labeled as such
     "retro88",                 # Selling a single game, modified Gun-Nac cart with 2500+ games
+    "retrovids1",              # Sells (likely) repro carts and only 90% positive reviews
     "samuel21tw",              # Sells repro carts
 ]
 
